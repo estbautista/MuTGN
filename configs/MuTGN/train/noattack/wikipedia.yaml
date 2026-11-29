@@ -28,5 +28,5 @@ scoring_params:
 
 paths:
   train_dir: data/splitted/noattack/wikipedia/train/
-  model_weights: models/MuTGN/wikipedia/model_weights.pt
+  model_weights: models/MuTGN/wikipedia/model_weights_seed_42.pt
   log_dir: logs/MuTGN/wikipedia/
