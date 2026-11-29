@@ -1,0 +1,7 @@
+cleaning:
+  num_features: 3
+
+paths:
+  dataset_raw:      data/raw/synthetic/synthetic.csv
+  edgelist_cleaned: data/cleaned/synthetic/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/synthetic/features_cleaned.csv

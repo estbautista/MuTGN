@@ -1,0 +1,15 @@
+global:
+  seed: 42
+  device: auto
+model:
+  num_eigvals: 16
+  short_term_win_size: 20
+  long_term_win_size: 80
+splitting:
+  train_test_ratio: 0.7
+  window_size: 600
+  window_shift: 600
+paths:
+  dataset: data/attacked/topology_IDswap/wikipedia/edgelist_attacked.csv
+  svd_weights: models/LADagg/wikipedia/svd_weights.pkl
+  score_file: outputs/LADagg/topology_IDswap/wikipedia/scores.pkl

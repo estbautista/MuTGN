@@ -1,0 +1,15 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 7900
+    end_time: 8000
+    sparsif_fraction: 0.8
+  - init_time: 8800
+    end_time: 8900
+    sparsif_fraction: 0.9
+paths:
+  edgelist_cleaned: data/cleaned/toy/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/toy/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_sparsification/toy/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_sparsification/toy/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_sparsification/toy/ground_truth_intervals.csv

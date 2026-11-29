@@ -1,0 +1,29 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 97459200
+    end_time: 97545600
+    persistence_fraction: 0.1
+    persistence_duration: 5
+  - init_time: 103334400
+    end_time: 103420800
+    persistence_fraction: 0.2
+    persistence_duration: 5
+  - init_time: 105148800
+    end_time: 105235200
+    persistence_fraction: 0.3
+    persistence_duration: 5
+  - init_time: 113529600
+    end_time: 113616000
+    persistence_fraction: 0.4
+    persistence_duration: 5
+  - init_time: 136512000
+    end_time: 136598400
+    persistence_fraction: 0.5
+    persistence_duration: 5
+paths:
+  edgelist_cleaned: data/cleaned/lastfm/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/lastfm/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_persistence/lastfm/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_persistence/lastfm/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_persistence/lastfm/ground_truth_intervals.csv

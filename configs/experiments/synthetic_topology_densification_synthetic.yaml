@@ -1,0 +1,35 @@
+
+global:
+  seed: 40
+  val_ratio: 0.3
+
+data:
+  train_path: data/splitted/synthetic_topology_densification_synthetic_train.pkl
+  test_path: data/splitted/synthetic_topology_densification_synthetic_test.pkl
+
+mutgn:
+  layer_dims: 
+    - [5, 5, 2]
+  lr: 3e-3
+  epochs: 1500
+  patience: 15
+  min_delta: 0.01
+  batch_size: 10
+  log_path: logs/MuTGN/synthetic_topology_densification_synthetic
+  model_weights_path: models/MuTGN/synthetic_topology_densification_synthetic.pt
+  score_file_path: outputs/synthetic_topology_densification_synthetic_scores_mutgn.pkl
+
+dta:
+  rank: 5
+  model_factors_path: models/DTA/synthetic_topology_densification_synthetic.pkl
+  score_file_path: outputs/synthetic_topology_densification_synthetic_scores_dta.pkl
+
+wintended:
+  score_file_path: outputs/synthetic_topology_densification_synthetic_scores_wintended.pkl
+
+swtf:
+  num_time_folds: 3
+  rank_mode_1: 10
+  rank_mode_2: 5
+  rank_mode_3: 2
+  score_file_path: outputs/synthetic_topology_densification_synthetic_scores_swtf.pkl

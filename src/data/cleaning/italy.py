@@ -1,0 +1,119 @@
+import os
+import csv
+import bz2
+import yaml
+import argparse
+import shutil
+import gzip
+import math
+import csv
+from typing import Generator
+from collections import defaultdict
+
+def sigmoid(x):
+    return 1 / (1 + math.exp(-x))
+
+def iter_hegemony_edges(filepath: str) -> Generator[tuple[str, str, float], None, None]:
+    """
+    Generator that yields valid weighted edges from a gzipped CSV file.
+    Yields tuples of (source, target, weight).
+    """
+    with gzip.open(filepath, "rt", newline="") as f:
+        reader = csv.reader(f)
+        next(reader)  # skip header
+        for row in reader:
+            weight = float(row[2])
+            if weight <= 1e-15:
+                continue
+            yield (row[0], row[1], weight)
+
+def reset_dir(path):
+    if os.path.exists(path):
+        for name in os.listdir(path):
+            p = os.path.join(path, name)
+            if os.path.isdir(p):
+                shutil.rmtree(p)
+            else:
+                os.remove(p)
+    else:
+        os.makedirs(path)
+
+def parse_timestamp_from_filename(snapshot_name):
+    snapshot_split = snapshot_name.replace("_", ".")
+    snapshot_label = snapshot_split.split(".")
+    return snapshot_label[4] + snapshot_label[5]
+
+def get_config():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", type=str, required=True)
+    args = parser.parse_args()
+    with open(args.config) as f:
+        config = yaml.safe_load(f)
+    return config
+
+def main():
+    config = get_config()
+
+    input_path = config["paths"]["dataset_raw"]
+    edges_out_csv = config["paths"]["edgelist_cleaned"]
+    node_features_out_csv = config["paths"]["features_cleaned"]
+
+    reset_dir(os.path.dirname(edges_out_csv))
+    reset_dir(os.path.dirname(node_features_out_csv))
+
+    filelist = sorted(os.listdir(input_path))
+
+    # global node and time relabeling across all snapshots
+    node_labels = {}
+    time_label = {}
+
+    # Writers 
+    with open(edges_out_csv, "w", newline="", encoding="utf-8") as f_edges, \
+         open(node_features_out_csv, "w", newline="", encoding="utf-8") as f_nodes:
+
+        w_edges = csv.writer(f_edges)
+        w_nodes = csv.writer(f_nodes)
+
+        for ts, snapshot in enumerate(filelist):
+            print(f"Processing snapshot {ts}: {snapshot}")
+
+            time_label[ts] = parse_timestamp_from_filename(snapshot)
+
+            # Per-snapshot accumulators for node feature mean
+            feat_sum = defaultdict(float)
+            feat_cnt = defaultdict(int)
+
+            snapshot_path = os.path.join(input_path, snapshot)
+
+            # Stream edges from bz2
+            for raw_src, raw_dst, weight in iter_hegemony_edges(snapshot_path):
+                # global node id mapping
+                if raw_src not in node_labels:
+                    node_labels[raw_src] = len(node_labels)
+                if raw_dst not in node_labels:
+                    node_labels[raw_dst] = len(node_labels)
+
+                src = node_labels[raw_src]
+                dst = node_labels[raw_dst]
+
+                # Saving of timestamped edge: (src, dst, ts, weight)
+                w_edges.writerow([src, dst, ts, weight])
+
+                # Incident-edge feature for both endpoints
+                feat_sum[src] += weight
+                feat_sum[dst] += weight
+                feat_cnt[src] += 1
+                feat_cnt[dst] += 1
+
+            # Write node features for this snapshot: (ts, node, mean_feature)
+            for node_id in sorted(feat_sum.keys()):
+                mean_feat = feat_sum[node_id] / feat_cnt[node_id] if feat_cnt[node_id] > 0 else 0.0
+                w_nodes.writerow([ts, node_id, f"{mean_feat:.15f}"])
+
+            # Ensure OS flushes data regularly (helps memory + crash safety)
+            f_edges.flush()
+            f_nodes.flush()
+
+if __name__ == "__main__":
+    main()
+

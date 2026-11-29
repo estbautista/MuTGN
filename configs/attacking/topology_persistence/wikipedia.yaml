@@ -1,0 +1,29 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 1918800
+    end_time: 1919400
+    persistence_fraction: 0.1
+    persistence_duration: 5
+  - init_time: 2028600
+    end_time: 2029200
+    persistence_fraction: 0.2
+    persistence_duration: 5
+  - init_time: 2112000
+    end_time: 2112600
+    persistence_fraction: 0.3
+    persistence_duration: 5
+  - init_time: 2286000
+    end_time: 2286600
+    persistence_fraction: 0.4
+    persistence_duration: 5
+  - init_time: 2309400
+    end_time: 2310000
+    persistence_fraction: 0.5
+    persistence_duration: 5
+paths:
+  edgelist_cleaned: data/cleaned/wikipedia/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/wikipedia/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_persistence/wikipedia/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_persistence/wikipedia/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_persistence/wikipedia/ground_truth_intervals.csv

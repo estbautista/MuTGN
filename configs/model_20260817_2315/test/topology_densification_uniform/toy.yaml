@@ -1,0 +1,19 @@
+global:
+  seed: 42
+  device: auto
+model:
+  layer_dims: [2, 2, 2, 1]
+  num_layers: 2
+  low_rank_dim: 2
+loss:
+  alpha: 0.5
+test_scoring:
+  window_size: 0
+test_finetune:
+  lr: 1e-5
+  steps: 0
+  score_threshold:
+paths:
+  test_dir: data/splitted/topology_densification_uniform/toy/test
+  model_weights: models/model_20260817_2315/toy/model_weights.pt
+  score_file: outputs/model_20260817_2315/topology_densification_uniform/toy/scores.pkl

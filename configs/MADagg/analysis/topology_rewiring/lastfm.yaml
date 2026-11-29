@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/topology_rewiring/lastfm/test
+  score_file: outputs/MADagg/topology_rewiring/lastfm/scores.pkl
+  plot_file: outputs/MADagg/topology_rewiring/lastfm/score_plot.png
+  metrics_file: outputs/MADagg/topology_rewiring/lastfm/metrics.txt

@@ -1,0 +1,29 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 730800
+    end_time: 731400
+    densif_fraction: 0.1
+    min_new_edges: 10
+  - init_time: 758400
+    end_time: 759000
+    densif_fraction: 0.1
+    min_new_edges: 10
+  - init_time: 787200
+    end_time: 787800
+    densif_fraction: 0.1
+    min_new_edges: 10
+  - init_time: 801600
+    end_time: 802200
+    densif_fraction: 0.2
+    min_new_edges: 10
+  - init_time: 843600
+    end_time: 844200
+    densif_fraction: 0.2
+    min_new_edges: 10
+paths:
+  edgelist_cleaned: data/cleaned/synthetic/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/synthetic/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_densification_structured/synthetic/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_densification_structured/synthetic/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_densification_structured/synthetic/ground_truth_intervals.csv

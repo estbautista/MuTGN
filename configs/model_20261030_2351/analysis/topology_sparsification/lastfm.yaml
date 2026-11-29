@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/topology_sparsification/lastfm/test
+  score_file: outputs/model_20261030_2351/topology_sparsification/lastfm/scores.pkl
+  plot_file: outputs/model_20261030_2351/topology_sparsification/lastfm/score_plot.png
+  metrics_file: outputs/model_20261030_2351/topology_sparsification/lastfm/metrics.txt

@@ -1,0 +1,50 @@
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+.env/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# --- OS and editor files ---
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Data directories (never commit real datasets) ---
+data/raw/*
+data/cleaned/*
+data/attacked/*
+data/splitted/*
+
+# --- ML artifacts (do not commit models, logs, outputs) ---
+models/*
+outputs/*
+logs/*
+reports/*
+
+# --- Build artifacts ---
+dist/
+build/
+*.egg-info/
+
+# --- Track folder structure ---
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/attacked/.gitkeep
+!data/splitted/.gitkeep
+!configs/.gitkeep
+!models/.gitkeep
+!notebooks/.gitkeep
+!outputs/.gitkeep
+!tests/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep

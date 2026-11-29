@@ -1,0 +1,9 @@
+model:
+  alpha: 0.15
+splitting:
+  train_test_ratio: 0.7
+  window_size: 86400
+  window_shift: 86400
+paths:
+  dataset: /data/attacked/topology_sparsification/enron/edgelist_attacked.csv
+  score_file: /outputs/DynAnomAgg/topology_sparsification/enron/scores.pkl

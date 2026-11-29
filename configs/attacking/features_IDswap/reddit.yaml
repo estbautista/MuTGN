@@ -1,0 +1,24 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 2148000
+    end_time: 2148600
+    swap_fraction: 0.1
+  - init_time: 2174400
+    end_time: 2175000
+    swap_fraction: 0.2
+  - init_time: 2213400
+    end_time: 2214000
+    swap_fraction: 0.3
+  - init_time: 2394600
+    end_time: 2395200
+    swap_fraction: 0.4
+  - init_time: 2651400
+    end_time: 2652000
+    swap_fraction: 0.5
+paths:
+  edgelist_cleaned: data/cleaned/reddit/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/reddit/features_cleaned.csv
+  edgelist_attacked: data/attacked/features_IDswap/reddit/edgelist_attacked.csv
+  features_attacked: data/attacked/features_IDswap/reddit/features_attacked.csv
+  ground_truth_intervals: data/attacked/features_IDswap/reddit/ground_truth_intervals.csv

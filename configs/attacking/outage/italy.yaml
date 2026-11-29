@@ -1,0 +1,14 @@
+global:
+  seed: 42
+
+attack_list:
+  - init_time: 708
+    end_time: 768
+
+paths:
+  edgelist_cleaned:   data/cleaned/italy/edgelist_cleaned.csv
+  features_cleaned:   data/cleaned/italy/features_cleaned.csv
+
+  edgelist_attacked:  data/attacked/outage/italy/edgelist_attacked.csv
+  features_attacked:  data/attacked/outage/italy/features_attacked.csv
+  ground_truth_intervals: data/attacked/outage/italy/ground_truth_intervals.csv

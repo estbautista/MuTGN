@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/noattack/synthetic/test
+  score_file: outputs/model_20260818_2052/noattack/synthetic/scores.pkl
+  plot_file: outputs/model_20260818_2052/noattack/synthetic/score_plot.png
+  metrics_file: outputs/model_20260818_2052/noattack/synthetic/metrics.txt

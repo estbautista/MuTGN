@@ -1,0 +1,8 @@
+cleaning:
+  num_features: 2
+
+paths:
+  edgelist_raw:       data/raw/SocialEvo/SocialEvo.csv
+  features_raw:       data/raw/SocialEvo/SocialEvo_feat.npy
+  edgelist_cleaned:   data/cleaned/SocialEvo/edgelist_cleaned.csv
+  features_cleaned:   data/cleaned/SocialEvo/features_cleaned.csv

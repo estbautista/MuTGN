@@ -1,0 +1,7 @@
+global:
+  seed: 42
+  device: auto
+paths:
+  test_dir: data/splitted/topology_sparsification/enron/test
+  model_factors: models/DTA/enron/learned_factors_2.pkl
+  score_file: outputs/DTA/topology_sparsification/enron/scores.pkl

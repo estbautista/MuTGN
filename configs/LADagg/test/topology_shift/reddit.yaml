@@ -1,0 +1,15 @@
+global:
+  seed: 42
+  device: auto
+model:
+  num_eigvals: 2
+  short_term_win_size: 5
+  long_term_win_size: 20
+splitting:
+  train_test_ratio: 0.7
+  window_size: 600
+  window_shift: 600
+paths:
+  dataset: data/attacked/topology_shift/reddit/edgelist_attacked.csv
+  svd_weights: models/LADagg/reddit/svd_weights.pkl
+  score_file: outputs/LADagg/topology_shift/reddit/scores.pkl

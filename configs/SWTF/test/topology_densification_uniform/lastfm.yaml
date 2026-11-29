@@ -1,0 +1,11 @@
+global:
+  seed: 42
+  device: auto
+model:
+  num_time_folds: 1
+  rank_mode_1: 32
+  rank_mode_2: 2
+  rank_mode_3: 1
+paths:
+  test_dir: data/splitted/topology_densification_uniform/lastfm/test
+  score_file: outputs/SWTF/topology_densification_uniform/lastfm/scores.pkl

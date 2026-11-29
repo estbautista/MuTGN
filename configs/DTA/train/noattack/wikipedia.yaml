@@ -1,0 +1,11 @@
+global:
+  seed: 42
+  val_ratio: 0.15
+  device: auto
+
+model:
+  rank: 8
+
+paths:
+  train_dir: data/splitted/noattack/wikipedia/train
+  model_factors: models/DTA/wikipedia/learned_factors_8.pkl

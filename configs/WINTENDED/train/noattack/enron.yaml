@@ -1,0 +1,10 @@
+global:
+  seed: 42
+  val_ratio: 0.15
+  device: auto
+
+model:
+  rank: 8
+
+paths:
+  train_dir: data/splitted/noattack/enron/train

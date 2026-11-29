@@ -1,0 +1,70 @@
+
+global:
+  nodes: 200
+  timestamps: 10000
+  seed: 42
+  test_ratio: 0.7
+
+community:
+  within_class_prob: 0.85
+  min_community_size: 8
+  decay_exponent_omega: 1.2 
+
+node_activation_prob:
+  decay_exponent_alpha: 1.1
+
+node_session:
+  mean_length_geometric_rho: 1.5
+  mean_edges_poisson_lambda: 1
+
+dynamics:
+  period: 50
+  low: 0.1
+  high: 1.0
+  phase: 0.0
+
+features:
+  kappa: 10
+
+
+paths:
+  dataset_raw: data/raw/italy/
+
+  edgelist_cleaned: data/cleaned/italy/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/italy/features_cleaned.csv
+
+  edgelist_attacked: data/attacked/italy/outage/edgelist_attacked.csv
+  features_attacked: data/attacked/italy/outage/features_attacked.csv
+
+  split_train_dir: data/splitted/italy/outage/train
+  split_test_dir: data/splitted/italy/outage/test
+
+cleaning:
+  num_features: 1
+
+attacking:
+  attack_list:
+    - [708, 767]
+    #- [2008800, 2678400]
+    #- [2041200, 2044800]
+    #- [2199600, 2203200]
+    #- [2221200, 2224800]
+    #- [2304000, 2307600]
+    #- [2383200, 2386800]
+    #- [2397600, 2401200]
+    #- [2541600, 2545200]
+    #- [2653200, 2656800]
+    #- [2656800, 2660400]
+    #- [2671200, 2674800]
+  
+splitting:
+  window_size: 60
+  window_shift: 12
+  sample_negatives_feat: true
+
+  topo_neg_sampling:
+    edge_current: 0.5
+    edge_history: 0.5
+    bipartite: 0.0
+    uniform: 0.0
+

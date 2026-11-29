@@ -1,0 +1,10 @@
+global:
+  seed: 42
+
+paths:
+  edgelist_cleaned:   data/cleaned/synthetic/edgelist_cleaned.csv
+  features_cleaned:   data/cleaned/synthetic/features_cleaned.csv
+
+  edgelist_attacked:  data/attacked/noattack/synthetic/edgelist_attacked.csv
+  features_attacked:  data/attacked/noattack/synthetic/features_attacked.csv
+  ground_truth_intervals: data/attacked/noattack/synthetic/ground_truth_intervals.csv

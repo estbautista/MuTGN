@@ -1,0 +1,24 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 1861200
+    end_time: 1861800
+    pair_fraction: 0.1
+  - init_time: 2049000
+    end_time: 2049600
+    pair_fraction: 0.2
+  - init_time: 2149800
+    end_time: 2150400
+    pair_fraction: 0.3
+  - init_time: 2290800
+    end_time: 2291400
+    pair_fraction: 0.4
+  - init_time: 2295000
+    end_time: 2295600
+    pair_fraction: 0.5
+paths:
+  edgelist_cleaned: data/cleaned/mooc/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/mooc/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_shuffling/mooc/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_shuffling/mooc/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_shuffling/mooc/ground_truth_intervals.csv

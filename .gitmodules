@@ -1,0 +1,15 @@
+[submodule "src/DTA"]
+	path = src/DTA
+	url = https://github.com/estbautista/DTA
+[submodule "src/WINTENDED"]
+	path = src/WINTENDED
+	url = https://github.com/estbautista/WINTENDED
+[submodule "src/SWTF"]
+	path = src/SWTF
+	url = https://github.com/estbautista/SWTF
+[submodule "src/MADagg"]
+	path = src/MADagg
+	url = https://github.com/estbautista/MAD
+[submodule "src/DynAnomAgg"]
+	path = src/DynAnomAgg
+	url = https://github.com/estbautista/DynAnom

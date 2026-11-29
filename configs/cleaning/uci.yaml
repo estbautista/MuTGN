@@ -1,0 +1,7 @@
+cleaning:
+  num_features: None
+
+paths:
+  dataset_raw:      data/raw/uci/uci.csv
+  edgelist_cleaned: data/cleaned/uci/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/uci/features_cleaned.csv

@@ -1,0 +1,11 @@
+global:
+  seed: 42
+  val_ratio: 0.15
+  device: auto
+
+model:
+  rank: 2
+
+paths:
+  train_dir: data/splitted/noattack/lastfm/train
+  model_factors: models/DTA/lastfm/learned_factors_2.pkl

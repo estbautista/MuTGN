@@ -1,0 +1,24 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 88732800
+    end_time: 88819200
+    pair_fraction: 0.1
+  - init_time: 90288000
+    end_time: 90374400
+    pair_fraction: 0.2
+  - init_time: 101692800
+    end_time: 101779200
+    pair_fraction: 0.3
+  - init_time: 107913600
+    end_time: 108000000
+    pair_fraction: 0.4
+  - init_time: 108345600
+    end_time: 108432000
+    pair_fraction: 0.5
+paths:
+  edgelist_cleaned: data/cleaned/enron/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/enron/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_shuffling/enron/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_shuffling/enron/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_shuffling/enron/ground_truth_intervals.csv

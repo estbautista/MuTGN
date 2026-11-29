@@ -1,0 +1,29 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 1918800
+    end_time: 1919400
+    densif_fraction: 0.1
+    min_new_edges: 10
+  - init_time: 2028600
+    end_time: 2029200
+    densif_fraction: 0.2
+    min_new_edges: 10
+  - init_time: 2112000
+    end_time: 2112600
+    densif_fraction: 0.3
+    min_new_edges: 10
+  - init_time: 2286000
+    end_time: 2286600
+    densif_fraction: 0.4
+    min_new_edges: 10
+  - init_time: 2309400
+    end_time: 2310000
+    densif_fraction: 0.5
+    min_new_edges: 10
+paths:
+  edgelist_cleaned: data/cleaned/wikipedia/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/wikipedia/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_densification_uniform/wikipedia/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_densification_uniform/wikipedia/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_densification_uniform/wikipedia/ground_truth_intervals.csv

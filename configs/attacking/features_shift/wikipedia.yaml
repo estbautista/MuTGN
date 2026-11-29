@@ -1,0 +1,29 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 1918800
+    end_time: 1919400
+    node_fraction: 0.1
+    shift: 30
+  - init_time: 2028600
+    end_time: 2029200
+    node_fraction: 0.2
+    shift: 30
+  - init_time: 2112000
+    end_time: 2112600
+    node_fraction: 0.3
+    shift: 30
+  - init_time: 2286000
+    end_time: 2286600
+    node_fraction: 0.4
+    shift: 30
+  - init_time: 2309400
+    end_time: 2310000
+    node_fraction: 0.5
+    shift: 30
+paths:
+  edgelist_cleaned: data/cleaned/wikipedia/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/wikipedia/features_cleaned.csv
+  edgelist_attacked: data/attacked/features_shift/wikipedia/edgelist_attacked.csv
+  features_attacked: data/attacked/features_shift/wikipedia/features_attacked.csv
+  ground_truth_intervals: data/attacked/features_shift/wikipedia/ground_truth_intervals.csv

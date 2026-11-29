@@ -1,0 +1,37 @@
+
+global:
+  seed: 42
+  val_ratio: 0.15
+
+data:
+  train_dir: data/splitted/italy_delta/outage/train
+  test_dir: data/splitted/italy_delta/outage/test
+
+mutgn:
+  layer_dims: 
+    - [2, 2, 2, 1]
+  embed_dim: 2
+  num_layers: 3
+  lr: 1e-6
+  epochs: 100
+  patience: 10
+  min_delta: 0.01
+  batch_size: 1
+  log_path: logs/MuTGN/italy_delta/outage/
+  model_weights_path: models/MuTGN/italy_delta/outage/model_weights.pt
+  score_file_path: outputs/MuTGN/italy_delta/outage/scores.pkl
+
+dta:
+  rank: 5
+  model_factors_path: models/DTA/synthetic_topology_densification_general.pkl
+  score_file_path: outputs/synthetic_topology_densification_general_scores_dta.pkl
+
+wintended:
+  score_file_path: outputs/synthetic_topology_densification_general_scores_wintended.pkl
+
+swtf:
+  num_time_folds: 3
+  rank_mode_1: 10
+  rank_mode_2: 5
+  rank_mode_3: 2
+  score_file_path: outputs/synthetic_topology_densification_general_scores_swtf.pkl

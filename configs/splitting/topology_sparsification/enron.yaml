@@ -1,0 +1,34 @@
+global:
+  seed: 42
+splitting:
+  window_size: 86400
+  window_shift: 86400
+  train_test_ratio: 0.7
+negative_samples_train:
+  sample_negative_topology: True
+  topo_neg_pos_ratio: 8
+  topo_edge_current: 0.33
+  topo_edge_history: 0.33
+  topo_bipartite: 0.33
+  topo_uniform: 0
+  topo_min_neg: 250
+  sample_negative_features: True
+  feat_neg_pos_ratio: 8
+  feat_min_neg: 250
+negative_samples_test:
+  sample_negative_topology: True
+  topo_neg_pos_ratio: 8
+  topo_edge_current: 0.33
+  topo_edge_history: 0.33
+  topo_bipartite: 0.33
+  topo_uniform: 0
+  topo_min_neg: 250
+  sample_negative_features: True
+  feat_neg_pos_ratio: 8
+  feat_min_neg: 250
+paths:
+  edgelist_attacked: data/attacked/topology_sparsification/enron/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_sparsification/enron/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_sparsification/enron/ground_truth_intervals.csv
+  split_train_dir: data/splitted/topology_sparsification/enron/train
+  split_test_dir: data/splitted/topology_sparsification/enron/test

@@ -1,0 +1,45 @@
+
+global:
+  nodes: 500
+  timestamps: 10000
+  seed: 40
+  test_ratio: 0.3
+
+community:
+  within_class_prob: 0.85
+  min_community_size: 8
+  decay_exponent_omega: 1.2 
+
+node_activation_prob:
+  decay_exponent_alpha: 1.1
+
+node_session:
+  mean_length_geometric_rho: 2
+  mean_edges_poisson_lambda: 1
+
+dynamics:
+  period: 50
+  low: 0.1
+  high: 1.0
+  phase: 0.0
+
+features:
+  kappa: 5
+
+paths:
+  edgelist_raw: data/raw/synthetic_topology_rewiring_edgelist.csv
+  features_raw: data/raw/synthetic_topology_rewiring_features.npz
+  data_cleaned: data/cleaned/synthetic_topology_rewiring.pkl
+  data_attacked: data/attacked/synthetic_topology_rewiring.pkl
+  data_splitted_train: data/splitted/synthetic_topology_rewiring_train.pkl
+  data_splitted_test: data/splitted/synthetic_topology_rewiring_test.pkl
+
+splitting:
+  rank: 5
+  window_size: 50
+  decompose_train_samples: False
+
+attacks:
+  attack_times:
+    - [9801, 9849]
+  fraction_attacked_edges: 0.1

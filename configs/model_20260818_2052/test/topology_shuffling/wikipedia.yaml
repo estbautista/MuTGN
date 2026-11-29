@@ -1,0 +1,19 @@
+global:
+  seed: 2026
+  device: auto
+model:
+  layer_dims: [64, 64, 16, 16]
+  num_layers: 2
+  low_rank_dim: 8
+loss:
+  alpha: 0.5
+test_scoring:
+  window_size: 0
+test_finetune:
+  lr: 1e-4
+  steps: 1
+  score_threshold:
+paths:
+  test_dir: data/splitted/topology_shuffling/wikipedia/test
+  model_weights: models/model_20260818_2052/wikipedia/model_weights_seed_2026.pt
+  score_file: outputs/model_20260818_2052/topology_shuffling/wikipedia/scores.pkl

@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/topology_shift/synthetic/test
+  score_file: outputs/SWTF/topology_shift/synthetic/scores.pkl
+  plot_file: outputs/SWTF/topology_shift/synthetic/score_plot.png
+  metrics_file: outputs/SWTF/topology_shift/synthetic/metrics.txt

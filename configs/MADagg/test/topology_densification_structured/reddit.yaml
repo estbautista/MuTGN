@@ -1,0 +1,12 @@
+global:
+  seed: 42
+  device: auto
+model:
+  context_length: 30
+splitting:
+  train_test_ratio: 0.7
+  window_size: 600
+  window_shift: 600
+paths:
+  dataset: data/attacked/topology_densification_structured/reddit/edgelist_attacked.csv
+  score_file: outputs/MADagg/topology_densification_structured/reddit/scores.pkl

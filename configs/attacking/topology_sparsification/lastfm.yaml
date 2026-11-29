@@ -1,0 +1,24 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 97459200
+    end_time: 97545600
+    sparsif_fraction: 0.1
+  - init_time: 103334400
+    end_time: 103420800
+    sparsif_fraction: 0.2
+  - init_time: 105148800
+    end_time: 105235200
+    sparsif_fraction: 0.3
+  - init_time: 113529600
+    end_time: 113616000
+    sparsif_fraction: 0.4
+  - init_time: 136512000
+    end_time: 136598400
+    sparsif_fraction: 0.5
+paths:
+  edgelist_cleaned: data/cleaned/lastfm/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/lastfm/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_sparsification/lastfm/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_sparsification/lastfm/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_sparsification/lastfm/ground_truth_intervals.csv

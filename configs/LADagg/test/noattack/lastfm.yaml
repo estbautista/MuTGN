@@ -1,0 +1,15 @@
+global:
+  seed: 42
+  device: auto
+model:
+  num_eigvals: 16
+  short_term_win_size: 20
+  long_term_win_size: 80
+splitting:
+  train_test_ratio: 0.7
+  window_size: 86400
+  window_shift: 86400
+paths:
+  dataset: data/attacked/noattack/lastfm/edgelist_attacked.csv
+  svd_weights: models/LADagg/lastfm/svd_weights.pkl
+  score_file: outputs/LADagg/noattack/lastfm/scores.pkl

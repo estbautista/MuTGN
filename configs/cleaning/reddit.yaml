@@ -1,0 +1,7 @@
+cleaning:
+  num_features: 172
+
+paths:
+  dataset_raw:      data/raw/reddit/reddit.csv
+  edgelist_cleaned: data/cleaned/reddit/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/reddit/features_cleaned.csv

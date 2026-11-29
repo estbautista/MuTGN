@@ -1,0 +1,7 @@
+cleaning:
+  num_features: 3
+
+paths:
+  dataset_raw:      data/raw/toy/toy.csv
+  edgelist_cleaned: data/cleaned/toy/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/toy/features_cleaned.csv

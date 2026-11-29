@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/topology_densification_structured/reddit/test
+  score_file: outputs/model_20260818_2052/topology_densification_structured/reddit/scores.pkl
+  plot_file: outputs/model_20260818_2052/topology_densification_structured/reddit/score_plot.png
+  metrics_file: outputs/model_20260818_2052/topology_densification_structured/reddit/metrics.txt

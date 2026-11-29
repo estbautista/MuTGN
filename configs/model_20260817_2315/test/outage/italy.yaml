@@ -1,0 +1,19 @@
+global:
+  seed: 42
+  device: auto
+model:
+  layer_dims: [4, 4, 4, 1]
+  num_layers: 2
+  low_rank_dim: 4
+loss:
+  alpha: 0.5
+test_scoring:
+  window_size: 0
+test_finetune:
+  lr: 1e-6
+  steps: 0
+  score_threshold:
+paths:
+  test_dir: data/splitted/outage/italy/test
+  model_weights: models/model_20260817_2315/italy/model_weights.pt
+  score_file: outputs/model_20260817_2315/outage/italy/scores.pkl

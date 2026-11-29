@@ -1,0 +1,7 @@
+global:
+  seed: 42
+  device: auto
+paths:
+  test_dir: data/splitted/topology_persistence/reddit/test
+  model_factors: models/DTA/reddit/learned_factors_8.pkl
+  score_file: outputs/DTA/topology_persistence/reddit/scores.pkl

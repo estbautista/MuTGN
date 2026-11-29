@@ -1,0 +1,9 @@
+model:
+  alpha: 0.85
+splitting:
+  train_test_ratio: 0.7
+  window_size: 600
+  window_shift: 600
+paths:
+  dataset: /data/attacked/topology_IDswap/synthetic/edgelist_attacked.csv
+  score_file: /outputs/DynAnomAgg/topology_IDswap/synthetic/scores.pkl

@@ -1,0 +1,32 @@
+global:
+  seed: 2026
+  val_ratio: 0.15
+  device: auto
+
+model:
+  layer_dims: [8, 8, 64, 1]
+  num_layers: 2
+  low_rank_dim: 8
+
+loss:
+  alpha: 0.5
+
+training:
+  lr: 1e-3
+  epochs: 200
+  batch_size: 64
+
+early_stop:
+  patience: 5
+  min_delta: 0.001
+
+scoring_params:
+  window_size: 0
+  lr: 1e-4
+  steps: 5
+  score_threshold:
+
+paths:
+  train_dir: data/splitted/noattack/enron/train
+  model_weights: models/model_20261030_2351/enron/model_weights_seed_2026.pt
+  log_dir: logs/model_20261030_2351/enron/

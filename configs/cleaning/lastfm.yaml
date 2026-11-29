@@ -1,0 +1,7 @@
+cleaning:
+  num_features:
+
+paths:
+  dataset_raw:      data/raw/lastfm/lastfm.csv
+  edgelist_cleaned: data/cleaned/lastfm/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/lastfm/features_cleaned.csv

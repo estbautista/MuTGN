@@ -1,0 +1,33 @@
+global:
+  seed: 42
+  number_nodes: 200
+  number_timestamps: 20000
+
+
+topology:
+  community_size_range: [20, 20]
+  community_size_powerlaw_exp: 1.2
+  community_intra_prob: 0.9
+
+  node_activity_range: [0.5, 1]
+  node_activity_powerlaw_exp: 1.2
+
+  session_mean_length: 1
+  session_mean_edges: 3
+  
+  period: 100
+  phase: 0
+  circadian_scaling_range: [0.8, 1]
+
+
+features:
+  signal_to_noise_ratio: 8
+  AR_mean_reverting_factor: 0.9
+
+  period: 100
+  phase: 0
+  jitter: 0
+
+
+paths:
+  dataset_raw: data/raw/toy/toy.csv

@@ -1,0 +1,37 @@
+
+global:
+  seed: 42
+  val_ratio: 0.15
+
+data:
+  train_dir: data/splitted/mooc/real_bans/train
+  test_dir: data/splitted/mooc/real_bans/test
+
+mutgn:
+  layer_dims: 
+    - [3, 3, 3, 4]
+    - [3, 3, 3, 4]
+  embed_dim: 3
+  lr: 1e-3
+  epochs: 100
+  patience: 5
+  min_delta: 0.01
+  batch_size: 25
+  log_path: logs/MuTGN/mooc/real_bans/
+  model_weights_path: models/MuTGN/mooc/real_bans/model_weights.pt
+  score_file_path: outputs/MuTGN/mooc/real_bans/scores.pkl
+
+dta:
+  rank: 5
+  model_factors_path: models/DTA/synthetic_topology_densification_general.pkl
+  score_file_path: outputs/synthetic_topology_densification_general_scores_dta.pkl
+
+wintended:
+  score_file_path: outputs/synthetic_topology_densification_general_scores_wintended.pkl
+
+swtf:
+  num_time_folds: 3
+  rank_mode_1: 10
+  rank_mode_2: 5
+  rank_mode_3: 2
+  score_file_path: outputs/synthetic_topology_densification_general_scores_swtf.pkl

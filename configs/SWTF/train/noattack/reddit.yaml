@@ -1,0 +1,13 @@
+global:
+  seed: 42
+  val_ratio: 0.15
+  device: auto
+
+model:
+  num_time_folds: 1
+  rank_mode_1: 32
+  rank_mode_2: 2
+  rank_mode_3: 1
+
+paths:
+  train_dir: data/splitted/noattack/reddit/train

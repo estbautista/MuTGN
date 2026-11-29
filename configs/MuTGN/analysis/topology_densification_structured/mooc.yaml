@@ -1,0 +1,5 @@
+paths:
+  test_dir: data/splitted/topology_densification_structured/mooc/test
+  score_file: outputs/MuTGN/topology_densification_structured/mooc/scores.pkl
+  plot_file: outputs/MuTGN/topology_densification_structured/mooc/score_plot.png
+  metrics_file: outputs/MuTGN/topology_densification_structured/mooc/metrics.txt

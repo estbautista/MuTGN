@@ -1,0 +1,11 @@
+global:
+  seed: 42
+  val_ratio: 0.15
+  device: auto
+
+model:
+  rank: 128
+  
+paths:
+  train_dir: data/splitted/noattack/synthetic/train
+  model_factors: models/DTA/synthetic/learned_factors_128.pkl

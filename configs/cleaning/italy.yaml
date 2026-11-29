@@ -1,0 +1,7 @@
+cleaning:
+  num_features: 1
+
+paths:
+  dataset_raw:      data/raw/italy/
+  edgelist_cleaned: data/cleaned/italy/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/italy/features_cleaned.csv

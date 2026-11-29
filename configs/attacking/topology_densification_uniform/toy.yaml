@@ -1,0 +1,17 @@
+global:
+  seed: 42
+attack_list:
+  - init_time: 156000
+    end_time: 156600
+    densif_fraction: 0.2
+    min_new_edges: 10
+  - init_time: 168000
+    end_time: 168600
+    densif_fraction: 0.2
+    min_new_edges: 10
+paths:
+  edgelist_cleaned: data/cleaned/toy/edgelist_cleaned.csv
+  features_cleaned: data/cleaned/toy/features_cleaned.csv
+  edgelist_attacked: data/attacked/topology_densification_uniform/toy/edgelist_attacked.csv
+  features_attacked: data/attacked/topology_densification_uniform/toy/features_attacked.csv
+  ground_truth_intervals: data/attacked/topology_densification_uniform/toy/ground_truth_intervals.csv
