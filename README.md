@@ -230,7 +230,7 @@ bash scripts/MuTGN/model_selection_wikipedia.sh
 bash scripts/MuTGN/shortlist_selection_wikipedia.sh
 ```
 
-After renaming the retained checkpoints `models_weights_seed_<seed>.pt`, the complete MuTGN testing campaign can be launched using:
+After renaming the retained checkpoints `model_weights_seed_<seed>.pt`, the complete MuTGN testing campaign can be launched using:
 
 ```bash
 bash scripts/MuTGN/launch_test_max.sh
