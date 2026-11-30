@@ -1,8 +1,8 @@
 # MuTGN
 
-This branch contains the source code, experimental configurations, scripts, and baseline implementations used for the experiments reported in *MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs*.
+This branch contains the source code, experimental configurations, scripts, and baseline implementations used for the experiments reported in the paper **MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs**, by M. Rahmani, C. Guilloteau, E. Bautista.
 
-The [Supplementary material PDF](Supplementary_material.pdf) contains detailed proofs of the computational complexity analysis, additional descriptions of the attacks, details on negative sampling and model selection, a description of the synthetic data generation process, and complete experimental performance results.
+The [Supplementary material PDF](Supplementary_material.pdf) contains the proofs of the computational complexity analysis, additional descriptions of the attacks, details on negative sampling and model selection, a description of the synthetic data generation process, and complete experimental performance results.
 
 The instructions below describe how to set up the environment and independently reproduce any of the experiments reported in the paper.
 
