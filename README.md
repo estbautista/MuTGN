@@ -1,6 +1,6 @@
 # MuTGN
 
-This branch contains the source code, experimental configurations, scripts, and baseline implementations used for the experiments reported in the paper **MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs**, by M. Rahmani, C. Guilloteau, E. Bautista.
+This branch contains the source code, experimental configurations, scripts, and baseline implementations used for the experiments reported in [*MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs*](https://arxiv.org/abs/2611.41244), by M. Rahmani, C. Guilloteau, and E. Bautista. The manuscript has been submitted to the Proceedings of the VLDB Endowment (PVLDB) for VLDB 2027.
 
 The [Supplementary material PDF](Supplementary_material.pdf) contains the proofs of the computational complexity analysis, additional descriptions of the attacks, details on negative sampling and model selection, a description of the synthetic data generation process, and complete experimental performance results.
 
@@ -346,9 +346,22 @@ The corresponding `launch_training.sh` and `launch_test_max.sh` scripts execute 
 
 ### Citation
 
-If you use MuTGN in your research, please cite the accompanying paper:
+If you use MuTGN in your research, please cite the accompanying [paper](https://arxiv.org/abs/2611.41244):
 
-Maryam Rahmani, Claire Guilloteau, and Esteban Bautista. *MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs* (2026).
+```bibtex
+@misc{rahmani2026mutgn,
+  title={MuTGN: A Multilinear Tensor-based Autoencoder
+         for Anomaly Detection in Temporal Graphs},
+  author={Rahmani, Maryam and Guilloteau, Claire
+          and Bautista, Esteban},
+  year={2026},
+  eprint={2611.41244},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2611.41244},
+  note={Submitted to the Proceedings of the VLDB Endowment (PVLDB) 2027}
+}
+```
 
 ### Licensing
 
