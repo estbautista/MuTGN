@@ -290,7 +290,7 @@ podman run --rm \
     --config configs/WINTENDED/test/topology_shuffling/wikipedia.yaml
 ```
 
-Ensure that the input and output paths in the selected YAML configuration correspond to the mounted directories. Verify that the hyperparameters correspond to the experiment you aim to reproduce, as described in the Suplementary material PDF.
+Ensure that the input and output paths in the selected YAML configuration correspond to the mounted directories. Verify that the hyperparameters correspond to the experiment you aim to reproduce, as described in the [Supplementary material PDF](Supplementary_material.pdf).
 
 After generating the anomaly scores, evaluate them using MuTGN's score analyzer:
 
